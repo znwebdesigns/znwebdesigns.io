@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZNWebDesigns | Website Design & Development in Pakistan</title>
+<meta name="description" content="ZNWebDesigns builds responsive business websites, WordPress sites, Shopify stores and custom web apps for companies across Pakistan. Chat on WhatsApp for a free quote.">
+<meta property="og:title" content="ZNWebDesigns | Website Design & Development in Pakistan">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#DC2626;--red2:#B91C1C;--black:#0A0A0A;--bg:#FFFFFF;--alt:#F5F5F5;--ink:#0A0A0A;--mute:#52525B;--line:#E4E4E7;--card:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0A0A;--alt:#141414;--ink:#FAFAFA;--mute:#A1A1AA;--line:#27272A;--card:#18181B;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A0A0A;--alt:#141414;--ink:#FAFAFA;--mute:#A1A1AA;--line:#27272A;--card:#18181B;color-scheme:dark}
+html{scroll-behavior:smooth}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,Inter,system-ui,sans-serif;line-height:1.65}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--black);color:#fff;z-index:5}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.2rem;text-decoration:none;color:#fff}.logo b{color:var(--red)}
+nav{display:flex;gap:22px;align-items:center;font-size:.95rem}nav a{text-decoration:none;color:#D4D4D8}nav a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:800;text-decoration:none;background:var(--red);color:#fff!important;border:2px solid var(--red)}
+.btn:hover{background:var(--red2);border-color:var(--red2)}
+.btn.o{background:transparent;border-color:#52525B}.btn.o:hover{border-color:#fff;background:transparent}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px var(--red)}
+.img{position:relative;border-radius:16px;min-height:260px;overflow:hidden;background:linear-gradient(135deg,#171717,#7f1d1d) center/cover no-repeat}
+.img svg{position:absolute;inset:0;width:100%;height:100%}
+.img::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 18px,rgba(255,255,255,.04) 18px 19px)}
+.img[data-v="2"]{background-image:linear-gradient(200deg,#0A0A0A,#DC2626)}.img[data-v="3"]{background-image:linear-gradient(160deg,#262626,#991B1B)}.img[data-v="4"]{background-image:linear-gradient(120deg,#450A0A,#0A0A0A)}.img[data-v="5"]{background-image:linear-gradient(240deg,#7f1d1d,#171717)}
+.hero{background:var(--black);color:#fff;padding:80px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(220,38,38,.35),transparent 70%)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;position:relative}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.1;margin:0 0 18px;font-weight:800;letter-spacing:-.02em}
+.hero p{color:#D4D4D8;font-size:1.08rem;max-width:34em}
+.pts{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;color:#fff;font-weight:600}
+.pts li::before{content:"✓";color:var(--red);font-weight:800;margin-right:10px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .img{min-height:380px;border:1px solid #3f3f46;box-shadow:0 30px 70px rgba(220,38,38,.25)}
+section{padding:72px 0}section.alt{background:var(--alt)}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 12px;letter-spacing:-.01em}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--red);margin-top:10px;border-radius:2px}
+.lead{color:var(--mute);max-width:46em;margin:16px 0 30px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.05rem}.card p{margin:0 0 10px;color:var(--mute);font-size:.95rem}
+.card a{color:var(--red);font-weight:800;font-size:.9rem;text-decoration:none}
+.ic{width:40px;height:40px;border-radius:10px;background:var(--black);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;margin-bottom:12px;border-bottom:3px solid var(--red)}
+.pf .img{min-height:170px;border-radius:10px;margin-bottom:14px}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));counter-reset:s}
+ol.steps li{counter-increment:s;border-top:3px solid var(--red);padding:14px 4px 0;font-weight:700}
+ol.steps li::before{content:counter(s);display:block;color:var(--red);font-weight:800;font-size:1.5rem}
+ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+ul.tags li{border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.92rem;background:var(--card)}
+ul.chk{padding-left:20px;color:var(--mute);margin:0}ul.chk li{margin-bottom:8px}ul.chk li::marker{color:var(--red)}
+.ban{min-height:200px;margin-top:28px}
+.ph{border:2px dashed var(--line);border-radius:14px;padding:26px;color:var(--mute)}.ph b{color:var(--ink);display:block}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:700}details p{color:var(--mute);margin:8px 0 0}
+.final{background:var(--black);color:#fff;text-align:center;position:relative;overflow:hidden}
+.final h2::after{margin:10px auto 0}.final p{max-width:40em;margin:16px auto 24px;color:#D4D4D8}
+.final .img{position:absolute;inset:0;border-radius:0;opacity:.35;min-height:0}.final .w{position:relative}
+footer{background:#000;color:#A1A1AA;padding:48px 0 32px;font-size:.93rem}footer h3{color:#fff;margin:0 0 8px}footer a{display:block;text-decoration:none;margin:4px 0}footer a:hover{color:#fff}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--red);color:#fff;padding:14px 20px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:6}
+@media(max-width:820px){.hero .w,.split{grid-template-columns:1fr}nav a:not(.btn){display:none}.hero .img{min-height:260px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#top">ZN<b>WebDesigns</b></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#process">Process</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a><a class="btn wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">WhatsApp Us</a></nav></div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+<div>
+<h1>Web Development Company Pakistan: Design, Develop, Launch &amp; Grow</h1>
+<p>ZNWebDesigns provides web development services Pakistan businesses can use to launch modern, responsive websites, from business sites to ecommerce stores and custom web applications.</p>
+<ul class="pts"><li>Business website development that turns visitors into enquiries</li><li>WordPress and Shopify stores built by specialist developers</li><li>Custom code from in-house programmers</li></ul>
+<div class="cta"><a class="btn wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Get a Free Quote on WhatsApp</a><a class="btn o" href="#services">Explore Our Services</a></div>
+</div>
+<div class="img" data-k="hero" data-v="1" role="img" aria-label="Web designers and developers working on a website project"></div>
+</div></div>
+
+<section><div class="w split">
+<div>
+<h2>A Professional Team of Web Designers and Web Developers</h2>
+<p class="lead">ZNWebDesigns is a web development company Pakistan businesses can hire for complete website solutions. As a website development company Pakistan startups and established firms can contact directly, we combine design, development, ecommerce and ongoing support under one roof. Our web designers, web developers, coders and programmers work as one team, from the first wireframe to launch. Whether you need a single website developer for a quick project or a full team for a large build, we scale to fit. We are a website design company focused on clean layouts, and a web design company in Pakistan that understands how local customers browse and buy.</p>
+</div>
+<div class="img" data-k="about" data-v="2" role="img" aria-label="Team planning a website layout together"></div>
+</div></section>
+
+<section class="alt" id="services"><div class="w">
+<h2>Our Web Design and Development Services</h2>
+<p class="lead">Explore the web development services Pakistan businesses need, organised into eight areas.</p>
+<div class="grid">
+<div class="card"><div class="ic">WD</div><h3>Website Design &amp; Development</h3><p>Business website development and corporate sites from a website design company that plans layout, content and conversion together. Our web design services cover responsive pages, redesigns and landing pages.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">WP</div><h3>WordPress Development</h3><p>WordPress development by an experienced WordPress developer and CMS developer: custom themes, plugins, speed and security.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">SH</div><h3>Shopify Development</h3><p>Shopify website development by a dedicated Shopify developer, with theme setup, payments, apps and store migration.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">EC</div><h3>Ecommerce Website Development</h3><p>Ecommerce website development and store website development with WooCommerce, secure checkout, inventory and order management.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">&lt;/&gt;</div><h3>Custom Website Development</h3><p>Custom website development in PHP, Laravel, React.js and Next.js, written by programmers who build clean, maintainable code.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">UX</div><h3>UI/UX Design</h3><p>Web design services in Figma: mobile-first interfaces, prototypes and conversion-focused pages from our web designers.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">MO</div><h3>Maintenance &amp; Optimization</h3><p>Updates, backups, security, bug fixes and technical SEO from our web developers.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+<div class="card"><div class="ic">HI</div><h3>Hosting &amp; Integration</h3><p>Domain and hosting setup, migration, business email, CRM and API integration.</p><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Learn More</a></div>
+</div></div></section>
+
+<section><div class="w split">
+<div class="img" data-k="why" data-v="3" role="img" aria-label="Developer reviewing website performance on a laptop"></div>
+<div>
+<h2>Why Choose ZNWebDesigns?</h2>
+<p class="lead">Our website development services Pakistan clients receive are built around performance, clarity and support.</p>
+<ul class="chk"><li>Custom website development, not recycled templates</li><li>Mobile-responsive pages for every screen</li><li>SEO-friendly architecture and fast loading</li><li>WordPress development and Shopify website development matched to your goals</li><li>Secure practices and transparent communication</li><li>Ongoing support after launch</li></ul>
+</div></div></section>
+
+<section class="alt" id="process"><div class="w">
+<h2>Our Development Process</h2>
+<p class="lead">Our web development company Pakistan process follows six clear steps. Every stage is shared with you, so you always know where your website development services Pakistan project stands.</p>
+<ol class="steps"><li>Discovery &amp; Requirements</li><li>Planning &amp; Strategy</li><li>UI/UX Design</li><li>Website Development</li><li>Testing &amp; QA</li><li>Launch &amp; Support</li></ol>
+<div class="img ban" data-k="process" data-v="4" role="img" aria-label="Whiteboard with website wireframes and sticky notes"></div>
+</div></section>
+
+<section><div class="w">
+<h2>Technologies We Use</h2>
+<p class="lead">As a website development company Pakistan teams can hire for modern stacks, we work with the tools below.</p>
+<ul class="tags"><li>WordPress</li><li>Shopify</li><li>WooCommerce</li><li>PHP</li><li>Laravel</li><li>React.js</li><li>Next.js</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>MySQL</li><li>Figma</li></ul>
+</div></section>
+
+<section class="alt" id="portfolio"><div class="w">
+<h2>Recent Projects</h2>
+<p class="lead">This portfolio shows our web development services Pakistan projects in practice.</p>
+<div class="grid pf">
+<div class="card"><div class="img" data-k="p1" data-v="1" role="img" aria-label="Business website project"></div><h3>Business Websites</h3><p>Corporate and service-business websites.</p></div>
+<div class="card"><div class="img" data-k="p2" data-v="2" role="img" aria-label="Ecommerce store project"></div><h3>Ecommerce Websites</h3><p>Online stores with secure checkout.</p></div>
+<div class="card"><div class="img" data-k="p3" data-v="3" role="img" aria-label="WordPress website project"></div><h3>WordPress Websites</h3><p>Custom themes and plugins.</p></div>
+<div class="card"><div class="img" data-k="p4" data-v="4" role="img" aria-label="Shopify store project"></div><h3>Shopify Stores</h3><p>Branded stores ready to sell.</p></div>
+<div class="card"><div class="img" data-k="p5" data-v="5" role="img" aria-label="Custom web application project"></div><h3>Custom Web Applications</h3><p>Laravel, React.js and Next.js builds.</p></div>
+</div></div></section>
+
+<section><div class="w">
+<h2>Industries We Serve</h2>
+<p class="lead">We tailor our website development services Pakistan companies request to these industries.</p>
+<ul class="tags"><li>Real Estate</li><li>Healthcare</li><li>Education</li><li>Construction</li><li>Legal Services</li><li>Ecommerce</li><li>Professional Services</li><li>Hospitality</li><li>Technology &amp; IT</li><li>Manufacturing</li></ul>
+<div class="img ban" data-k="ind" data-v="5" role="img" aria-label="Modern city skyline representing different industries"></div>
+</div></section>
+
+<section class="alt"><div class="w">
+<h2>Client Feedback</h2>
+<div class="ph" style="margin-top:20px"><b>Reviews coming soon</b>Verified feedback about our website development company Pakistan projects will appear here after client approval.</div>
+</div></section>
+
+<section id="faq"><div class="w">
+<h2>Frequently Asked Questions</h2>
+<details><summary>What does a web development company Pakistan businesses hire actually do?</summary><p>It plans, designs, builds, tests and launches your website, then supports it afterwards with updates, security and performance work.</p></details>
+<details><summary>Which web development services Pakistan clients can order from ZNWebDesigns?</summary><p>Business website development, WordPress, Shopify, ecommerce, custom builds, UI/UX, maintenance and hosting setup.</p></details>
+<details><summary>How much does a website development company Pakistan businesses hire charge?</summary><p>Pricing depends on pages, features and integrations. Message us on WhatsApp with your requirements for a clear quote.</p></details>
+<details><summary>How long do website development services Pakistan projects usually take?</summary><p>Simple business sites often take a few weeks. Ecommerce and custom builds take longer, depending on scope.</p></details>
+<details><summary>Do you build with WordPress, Shopify and custom code?</summary><p>Yes. We offer WordPress development, Shopify website development and custom website development, and recommend the platform that fits your goals, budget and growth plans.</p></details>
+</div></section>
+
+<section class="final"><div class="img" data-k="cta" data-v="2" role="img" aria-label="Abstract red and black background"></div><div class="w">
+<h2>Ready to Build Your Professional Website?</h2>
+<p>Message us today. Our web development company Pakistan team handles design, development and launch, with website development services Pakistan businesses can grow with over time.</p>
+<div class="cta" style="justify-content:center"><a class="btn wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Start Your Project on WhatsApp</a></div>
+</div></section>
+</main>
+
+<footer><div class="w">
+<div class="grid" style="margin-bottom:24px"><div><h3>ZNWebDesigns</h3><p>ZNWebDesigns offers web development services Pakistan businesses use for WordPress, Shopify and custom projects. We are a website development company Pakistan clients can contact by WhatsApp.</p></div>
+<div><h3>Navigate</h3><a href="#services">Services</a><a href="#process">Process</a><a href="#portfolio">Portfolio</a><a href="#faq">FAQ</a></div>
+<div><h3>Contact</h3><a class="wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+<div>© 2026 ZNWebDesigns. Privacy Policy · Terms &amp; Conditions</div>
+</div></footer>
+<a class="wa wl" href="https://wa.link/2zmqdw" target="_blank" rel="noopener" aria-label="Chat with ZNWebDesigns on WhatsApp">WhatsApp</a>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ZNWebDesigns","slogan":"Design. Develop. Launch. Grow.","areaServed":"PK"}</script>
+<script>
+// Paste Unsplash image URLs here (use a different one per slot). Works once the page is hosted on your own site.
+var IMG={hero:"",about:"",why:"",process:"",p1:"",p2:"",p3:"",p4:"",p5:"",ind:"",cta:""};
+var K="#DC2626",B="#0A0A0A",D="#18181B",W="#fff",L="#F4F4F5",N="#D4D4D8",E="#E4E4E7";
+function R(x,y,w,h,f,r,o){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+(r==null?6:r)+'" fill="'+f+'"'+(o?' opacity="'+o+'"':'')+'/>'}
+function C(x,y,r,f,o){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'"'+(o?' opacity="'+o+'"':'')+'/>'}
+function T(x,y,s,f,t,o){return '<text x="'+x+'" y="'+y+'" font-size="'+s+'" font-weight="800" font-family="monospace,sans-serif" fill="'+f+'"'+(o?' opacity="'+o+'"':'')+'>'+t+'</text>'}
+function BR(x,y,w,h,i){return R(x,y,w,h,W,10)+R(x,y,w,20,E,10)+R(x,y+10,w,10,E,0)+C(x+14,y+10,3.5,K)+C(x+27,y+10,3.5,"#A1A1AA")+C(x+40,y+10,3.5,"#A1A1AA")+i}
+function card(x,y,w,h){return R(x,y,w,h,L,8)+R(x+10,y+10,w-20,h*.5,E,6)+R(x+10,y+h*.5+20,w*.4,8,K,4)+R(x+10,y+h*.5+34,w*.6,6,N,3)}
+function person(x,c){return R(x-34,168,68,80,c,30)+C(x,138,26,E)}
+function sky(){var b=[[20,70,120],[110,60,170],[190,80,100],[290,70,190],[380,90,140],[490,60,110],[570,80,180],[670,70,130],[760,90,160],[870,70,100],[960,80,150],[1060,70,120],[1130,60,90]],s=C(900,86,50,K,.9)+C(900,86,80,K,.18);b.forEach(function(q){s+=R(q[0],240-q[2],q[1],q[2],D,0);for(var wy=240-q[2]+14;wy<226;wy+=22)for(var wx=q[0]+10;wx<q[0]+q[1]-14;wx+=18)s+=R(wx,wy,8,10,(wx+wy)%3?"#3F3F46":K,1,(wx+wy)%3?0:.85)});return s}
+function steps(){var s=R(0,118,1200,3,"#27272A",0);for(var i=0;i<6;i++){var x=60+i*190;s+=R(x,70,160,100,D,12)+R(x,70,160,6,K,3)+C(x+36,122,22,K)+T(x+29,130,22,W,i+1)+R(x+68,108,76,8,"#52525B",4)+R(x+68,126,52,8,"#3F3F46",4)+R(x+16,150,128,6,"#27272A",3);if(i<5)s+=R(x+160,118,30,4,K,2)}return s}
+function code(){var s="",w=[140,200,100,260,180,120,220,90,170,240];w.forEach(function(v,i){s+=R(760+(i%3)*18,40+i*18,v,8,i%4?"#52525B":K,4,.9)});return s}
+var S={
+hero:[600,500,C(480,110,190,K,.18)+C(480,110,120,K,.18)+BR(50,90,380,250,R(66,120,200,16,K)+R(66,146,260,9,N)+R(66,162,220,9,N)+R(66,184,90,26,K,13)+R(300,120,115,100,B,10)+R(310,130,60,8,K,4)+R(310,146,90,6,"#52525B",3)+card(66,240,108,84)+card(184,240,108,84)+card(302,240,113,84))+R(220,340,60,14,"#52525B",3)+R(180,354,140,8,"#71717A",4)+R(330,270,150,200,W,16)+R(342,284,126,70,B,8)+R(352,296,50,10,K,5)+R(342,366,80,8,N)+R(342,382,110,8,N)+R(342,406,60,20,K,10)+R(432,340,92,150,"#27272A",18)+R(438,346,80,138,W,14)+R(446,356,64,40,K,6)+R(446,406,64,8,N)+R(446,422,44,8,N)+R(446,444,64,20,B,10)],
+about:[600,300,C(300,120,150,K,.15)+person(110,K)+person(490,W)+R(180,30,240,100,W,8)+R(192,42,90,10,K,4)+R(192,60,216,6,N,3)+R(192,74,150,6,N,3)+R(192,92,60,24,B,6)+R(262,92,60,24,L,6)+R(332,92,60,24,L,6)+R(250,170,100,60,W,6)+R(262,182,76,8,K,4)+R(262,198,50,6,N,3)+R(60,230,480,14,"#27272A",6)+R(240,230,120,6,"#71717A",3)],
+why:[600,300,C(300,150,170,K,.14)+R(100,252,400,12,"#3F3F46",6)+R(130,40,340,214,D,14)+R(142,52,316,190,W,8)+'<circle cx="210" cy="140" r="42" fill="none" stroke="'+E+'" stroke-width="12"/><circle cx="210" cy="140" r="42" fill="none" stroke="'+K+'" stroke-width="12" stroke-linecap="round" stroke-dasharray="230 264" transform="rotate(-90 210 140)"/>'+R(160,200,100,8,N,4)+R(160,216,60,8,N,4)+R(290,172,22,48,E,4)+R(322,150,22,70,E,4)+R(354,120,22,100,K,4)+R(386,140,22,80,E,4)+R(418,96,22,124,K,4)+R(290,66,140,8,N,4)+C(470,46,24,K)+'<path d="M459 46l8 8 14-16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>'],
+process:[1200,240,C(600,120,260,K,.1)+steps()],
+p1:[600,300,C(480,60,130,K,.18)+BR(90,30,420,250,R(106,58,40,10,K,4)+R(380,60,30,8,N,4)+R(420,60,30,8,N,4)+R(460,56,36,14,K,7)+R(106,88,160,16,B,4)+R(106,112,200,8,N,4)+R(106,128,170,8,N,4)+R(106,150,70,22,K,11)+R(330,88,166,90,L,8)+R(346,104,60,10,K,5)+R(122,196,106,64,L,8)+R(238,196,106,64,L,8)+R(354,196,142,64,L,8)+C(140,214,6,K)+C(256,214,6,K)+C(372,214,6,K))],
+p2:[600,300,C(120,240,120,K,.15)+BR(90,30,420,250,R(106,58,60,10,B,4)+C(484,63,9,K)+R(106,82,122,84,L,8)+R(238,82,122,84,L,8)+R(370,82,122,84,L,8)+R(114,90,106,44,E,6)+R(246,90,106,44,E,6)+R(378,90,106,44,E,6)+R(114,144,40,8,K,4)+R(246,144,40,8,K,4)+R(378,144,40,8,K,4)+R(106,176,122,84,L,8)+R(238,176,122,84,L,8)+R(370,176,122,84,L,8)+R(114,184,106,44,E,6)+R(246,184,106,44,E,6)+R(378,184,106,44,E,6)+R(114,238,40,8,K,4)+R(246,238,40,8,K,4)+R(378,238,40,8,K,4))],
+p3:[600,300,C(500,240,140,K,.15)+BR(90,30,420,250,C(130,74,16,B)+T(122,81,20,W,"W")+R(160,66,60,8,N,4)+R(106,98,90,160,L,8)+R(116,110,60,8,K,4)+R(116,128,70,6,N,3)+R(116,142,60,6,N,3)+R(116,156,66,6,N,3)+R(210,98,286,70,K,8)+R(222,112,100,10,W,5)+R(222,130,160,6,W,3,.7)+R(210,180,200,10,B,4)+R(210,198,286,7,N,3)+R(210,212,250,7,N,3)+R(210,226,200,7,N,3)+R(210,242,70,16,K,8))],
+p4:[600,300,C(300,150,150,K,.16)+R(70,80,110,64,D,10)+C(92,102,8,K)+R(108,98,56,6,"#52525B",3)+R(84,122,84,6,"#3F3F46",3)+R(420,150,120,64,D,10)+C(442,172,8,K)+R(458,168,66,6,"#52525B",3)+R(434,192,90,6,"#3F3F46",3)+R(210,14,180,276,"#27272A",26)+R(220,26,160,252,W,18)+R(230,38,140,96,L,10)+R(278,60,44,44,K,6)+'<path d="M288 62v-8a12 12 0 0124 0v8" fill="none" stroke="'+K+'" stroke-width="5"/>'+R(230,146,100,10,B,4)+R(230,164,60,8,K,4)+R(230,186,140,28,K,14)+R(230,228,140,8,E,4)+R(230,244,100,8,E,4)],
+p5:[600,300,C(500,60,140,K,.16)+R(80,22,440,260,D,12)+R(80,22,72,260,B,12)+R(94,48,44,8,K,4)+R(94,70,44,8,"#52525B",4)+R(94,92,44,8,"#52525B",4)+R(94,114,44,8,"#52525B",4)+R(170,40,100,44,"#27272A",8)+R(282,40,100,44,"#27272A",8)+R(394,40,110,44,K,8)+R(180,50,50,8,"#A1A1AA",4)+R(292,50,50,8,"#A1A1AA",4)+R(404,50,50,8,W,4)+'<polyline points="170,230 220,200 270,215 320,160 370,180 430,120 500,140" fill="none" stroke="'+K+'" stroke-width="4" stroke-linejoin="round"/>'+R(170,100,334,2,"#27272A",1)+R(170,148,334,2,"#27272A",1)+T(176,128,22,K,"&lt;/&gt;")],
+ind:[1200,240,C(900,86,170,K,.1)+sky()],
+cta:[1200,300,C(300,150,260,K,.14)+C(900,150,200,K,.12)+T(60,250,290,K,"&lt;/&gt;",.45)+code()]
+};
+document.querySelectorAll("[data-k]").forEach(function(e){var k=e.dataset.k,s=S[k],u=IMG[k];if(s)e.insertAdjacentHTML("afterbegin",'<svg aria-hidden="true" viewBox="0 0 '+s[0]+' '+s[1]+'" preserveAspectRatio="xMidYMid slice">'+R(0,0,s[0],s[1],"#111113",0)+s[2]+'</svg>');if(u){e.innerHTML="";e.style.backgroundImage="url('"+u+"')"}});
+</script>
+</body>
+</html>
